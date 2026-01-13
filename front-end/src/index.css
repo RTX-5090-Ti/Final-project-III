@@ -1,0 +1,45 @@
+@import "tailwindcss";
+/* Header table giống demo (màu tím nhạt) */
+.ant-table-thead > tr > th {
+  background: #f5f3ff !important;
+  font-weight: 600 !important;
+}
+
+/* Pill trạng thái */
+.tm-pill {
+  border-radius: 9999px !important;
+  padding: 2px 10px !important;
+}
+
+/* Thanh tiêu đề section kiểu giống ảnh */
+.tm-section__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.tm-section__title::before,
+.tm-section__title::after {
+  content: "";
+  height: 2px;
+  background: #c4b5fd; /* violet-300 */
+  flex: 1;
+  border-radius: 999px;
+}
+
+.tm-section__title span {
+  padding: 0 6px;
+  color: #111827;
+}
+
+.tm-section__title--row {
+  justify-content: space-between;
+}
+
+.tm-section__title--row::before,
+.tm-section__title--row::after {
+  flex: 1;
+}
